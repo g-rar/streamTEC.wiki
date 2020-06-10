@@ -12,9 +12,9 @@
 * [Diagramas y patrones](https://github.com/g-rar/streamTEC/wiki/Documentaci%C3%B3n#diagramas-y-patrones)
 * [Sobre accesibilidad](https://github.com/g-rar/streamTEC/wiki/Documentaci%C3%B3n#algunas-palabras-sobre-accesibilidad)
 * [Principios SOLID](https://github.com/g-rar/streamTEC/wiki/Documentaci%C3%B3n#principios-solid)
-* [Referencias](https://github.com/g-rar/streamTEC/wiki/Documentaci%C3%B3n#referencias)
 * [Distribución de trabajo](https://github.com/g-rar/streamTEC/wiki/Documentaci%C3%B3n#distribuci%C3%B3n-de-trabajo)
 * [Conlusiones y recomendaciones](https://github.com/g-rar/streamTEC/wiki/Documentaci%C3%B3n#conclusiones-y-recomendaciones)
+* [Referencias](https://github.com/g-rar/streamTEC/wiki/Documentaci%C3%B3n#referencias)
 # Introducción
 En este trabajo se buscó una solución enfocada en el modelado de datos y arquitectura de software. El propósito general es hacer un prototipo de una plataforma de streaming que ofrezca suscripciones para consumir contenido como música y videos. Se implementó con tecnología web usando Angular y Firebase.
 

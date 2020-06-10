@@ -82,6 +82,7 @@ Solo faltaría la interfaz de modelo para los usuarios y ya tendríamos una impl
 Una ventaja más que ofrece el desarrollo web, es que añadir capacidades de accesibilidad es extremadamente sencillo. Practicamente que el navegador hace todo por uno, pues a la ventana del navegador se le puede hacer zoom para que el contenido sea visible para todos los usuarios. Otro tema importante fue la selección de colores para que hubiera sufiente contraste entre el texto, el fondo, y demás componentes de la interfaz. Para realizar ajustes de colores en caso de que el usuario sea daltónico, se pueden usar diversos plug-ins para el navegador para que se ajuste el contenido al tipo de daltonismo que padezca el usuario.
 
 ## Principios SOLID:
+Aunque la metodología SOLID surgió de la programación orientada a objetos, muchas de las buenas prácticas se pueden traducir al entorno de Angular-TypeScript. Particularmente en esta aplicación se hizo, en términos generales, lo siguiente:
 * **S**: Cada componente y servicio se encarga a nivel lógico de una única tarea. Un único "rol": el servicio (controlador) de productos se encargan de la lógica de manejo, obtención y guardado de productos, así también con el servicio  o controlador de usuarios, los componentes de interfaz solo manejan la lógica necesaria para mostrar información y procesar inputs del usuario.
 * **O**: A nivel de navegación se construyó el menú lateral para que sea sencillo añadir nuevos íconos o nuevas opciones. La lógica de manejo de productos no depende de qué tipo de producto sea, lo cual permite que se puedan añadir tipos de productos, además se construyeron los thumbnails de modo que se puede añadir la plantilla html para mostrar un tipo de producto nuevo y a partir del tipo se usa la plantilla correspondiente, sin necesidad de modificar código existente.
 * **L**: La construcción de los thumbnails se hizo de modo que un thumbnail reciba un producto (clase padre) y sin importar qué clase hija sea ese producto el thumbnail se contruye correctamente. Pero aparte de los productos, no se utiliza más herencia.
@@ -97,4 +98,4 @@ Fue un trabajo grande en comparación con el enunciado. Sin embargo se logró mu
 ## Referencias
 * Firebase: https://firebase.google.com/
 * Angular: https://angular.io/
-* Principios SOLID
+* Principios SOLID: https://en.wikipedia.org/wiki/SOLID

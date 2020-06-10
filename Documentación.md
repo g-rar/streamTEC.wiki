@@ -68,8 +68,10 @@ Del mismo modo se implementó un controlador similar para los usuarios, más esp
 
 ![](https://i.ibb.co/DYhgTKH/Anotaci-n-2020-06-09-223204.png)
 
-Como plus añadido nótese como se tiene la propiedad user$, el '$' en TypeScript se usa como sufijo para denotar que esa propiedad es un **observable**, cuyo uso en realidad es común en el desarrollo web.
+### Una breve aparición de Observable
+Como plus añadido nótese como se tiene la propiedad user$, el '$' en TypeScript se usa como sufijo para denotar que esa propiedad es un **observable**, cuyo uso en realidad es común en el desarrollo web. Es genial para hacer cambios dinámicos en la aplicación dependiendo de la información del usuario. 
 
+### Modelo de usuario
 Solo faltaría la interfaz de modelo para los usuarios y ya tendríamos una implementación aproximada a la arquitectura Model View Controller. Con los Views siendo por supuesto los componentes de la UI.
 
 ![](https://i.ibb.co/GWT2JMt/Anotaci-n-2020-06-09-223942.png)
@@ -79,10 +81,16 @@ Una ventaja más que ofrece el desarrollo web, es que añadir capacidades de acc
 
 ## Principios SOLID:
 * **S**: Cada componente y servicio se encarga a nivel lógico de una única tarea. Un único "rol": el servicio (controlador) de productos se encargan de la lógica de manejo, obtención y guardado de productos, así también con el servicio  o controlador de usuarios, los componentes de interfaz solo manejan la lógica necesaria para mostrar información y procesar inputs del usuario.
-* **O**: A nivel de navegación se construyó el menú lateral para que sea sencillo añadir nuevos íconos o nuevas opciones. Se construyeron los thumbnails de modo que se puede añadir la plantilla html para mostrar un tipo de producto nuevo y a partir del tipo se usa la plantilla correspondiente, sin necesidad de modificar código existente.
-* **L**: La construcción de los thumbnails se hizo de modo que un thumbnail reciba un producto (clase padre) y sin importar qué clase hija sea ese producto el thumbnail se contruye correctamente. 
-* **I**: Se construyeron varias páginas, una para cada "actividad" del usuario (siguiendo la filosofía de desarrollo en Android)
-* **D**: Los servicios funcionan como abstracciones, que además Angular agrega a las clases mediante inyección de dependencias.
+* **O**: A nivel de navegación se construyó el menú lateral para que sea sencillo añadir nuevos íconos o nuevas opciones. La lógica de manejo de productos no depende de qué tipo de producto sea, lo cual permite que se puedan añadir tipos de productos, además se construyeron los thumbnails de modo que se puede añadir la plantilla html para mostrar un tipo de producto nuevo y a partir del tipo se usa la plantilla correspondiente, sin necesidad de modificar código existente.
+* **L**: La construcción de los thumbnails se hizo de modo que un thumbnail reciba un producto (clase padre) y sin importar qué clase hija sea ese producto el thumbnail se contruye correctamente. Pero aparte de los productos, no se utiliza más herencia.
+* **I**: Se construyeron varias páginas, una para cada "actividad" del usuario (siguiendo la filosofía de desarrollo en Android). A nivel de código cada componente y servicio depende únicamente de los elementos que utiliza o de los que se compone. 
+* **D**: Los servicios funcionan como abstracciones, que además Angular agrega a las clases mediante inyección de dependencias. Los controladores en sí mismos se entienden como abstracciones de "administrador" de información para clases particulares.
+
+## Distribución de trabajo
+Todo yo 😅. Sería justo darle crédito a los desarrolladores de las tecnologías web, Angular, Firebase y la API YouTube que hicieron las herramientas para realizar este trabajo 💖.
+
+## Conclusiones y recomendaciones
+Fue un trabajo grande en comparación con el enunciado. Sin embargo se logró mucho en poco tiempo. Como reflexión acerca de los patrones de diseño y recomendación para la arquitectura y diseño de software quería que este proyecto fuera testimonio de que los patrones de diseño deben verse como **herramientas** para la solución de problemas, no como problemas a resolver en sí mismos. Por ejemplo: si un proyecto no tiene la intención de expandirse en alcance en ningún momento, diseñar la aplicación para que sea expandible en cada minucioso aspecto puede en realidad ser contraproducente y solo añadir costo/complejidad en el desarrollo y mantenimiento de modo innecesario. Por eso el arquitecto de software tiene que diseñar la solución al problema respondiendo al problema y a futuros problemas potenciales, balanceando que no crezca en complejidad innecesaria.
 
 ## Referencias
 * Firebase: https://firebase.google.com/

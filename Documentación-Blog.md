@@ -35,6 +35,4 @@ La intención inicial de la aplicación era que se utilizaran datos almacenados 
 * **Manejo de usuarios**: Usa Firebase Authentication para la creación de cuentas usando correo y contraseña. 
 * **Consumo de una API externa**: Para la generación (y consumo) de contenido se utilizan videos de YouTube, tanto para videos como para música. Se puede crear contenido en la dirección [/addContent](https://g-rar.github.io/streamTEC/addContent) e ingresando una URL de algún video de youtube junto con unos pocos datos adicionales para cumplir con los requerimientos.
 
-# Ahora sí, la documentación que pidió la profe jejeps
-## Diagramas y patrones:
-Creo conveniente hacer un diagrama de clases con todos los elementos que genera angular, pues sería muy poca de la información sería relevante a la evaluación. Por lo que voy a usar los diagramas para ilustrar elementos significativos de la aplicación. Y
+

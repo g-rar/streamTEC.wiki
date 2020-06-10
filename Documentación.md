@@ -38,7 +38,7 @@ Una última razón para utilizar un framework como angular es que el diseño del
 También se utilizó [firebase](https://firebase.google.com/) para el almacenamiento de datos y manejo de usuarios, y se implementó la  [API de datos de YouTube](https://developers.google.com/youtube/v3) para la generación de contenido. Lo cual me lleva a...
 
 ### Funcionalidad adicional, los patrones ahora sí parecen necesarios...
-La intención inicial de la aplicación era que se utilizaran datos almacenados en memoria apegandose al diseño propio. Pero esto genera el problema de que se realiza la aplicación utilizando los patrones de diseño porque los patrones de diseño son un requerimiento **del problema** y no una solución **para el problema**. Por esta razón (además de desafío propio) se añadieron las siguientes características:
+La intención inicial de la aplicación era que se utilizaran datos dummy almacenados en memoria apegandose al diseño propio. Pero esto genera el problema de que se realiza la aplicación utilizando los patrones de diseño porque los patrones de diseño son un requerimiento **del problema** y no una solución **para el problema**. Por esta razón (además de desafío propio) se añadieron las siguientes características:
 * **Es una verdadera aplicación web**: Está almacenada en el host de gitHubPages y es utilizable desde cualquier dispositivo con un navegador de internet (parcialmente, se recomienda usarse en un navegador de escritorio 😅).
 * **Persistencia de datos**: Usa la BD de Firestore para guardar información sobre los productos y de los usuarios.
 * **Manejo de usuarios**: Usa Firebase Authentication para la creación de cuentas usando correo y contraseña. 

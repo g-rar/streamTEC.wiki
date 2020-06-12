@@ -79,7 +79,7 @@ Solo faltaría la interfaz de modelo para los usuarios y ya tendríamos una impl
 ![](https://i.ibb.co/GWT2JMt/Anotaci-n-2020-06-09-223942.png)
 
 ## Algunas palabras sobre accesibilidad
-Una ventaja más que ofrece el desarrollo web, es que añadir capacidades de accesibilidad es extremadamente sencillo. Practicamente que el navegador hace todo por uno, pues a la ventana del navegador se le puede hacer zoom para que el contenido sea visible para todos los usuarios. Otro tema importante fue la selección de colores para que hubiera sufiente contraste entre el texto, el fondo, y demás componentes de la interfaz. Para realizar ajustes de colores en caso de que el usuario sea daltónico, se pueden usar diversos plug-ins para el navegador para que se ajuste el contenido al tipo de daltonismo que padezca el usuario.
+Una ventaja más que ofrece el desarrollo web, es que añadir capacidades de accesibilidad es extremadamente sencillo. Practicamente que el navegador hace todo por uno, pues a la ventana del navegador se le puede hacer zoom para que el contenido sea visible para todos los usuarios. Además existen narradores de pantalla que leen automáticamente el contenido de la página, como [ChromeVox](https://chrome.google.com/webstore/detail/chromevox-classic-extensi/kgejglhpjiefppelpmljglcjbhoiplfn/related?hl=en). Otro tema importante fue la selección de colores para que hubiera sufiente contraste entre el texto, el fondo, y demás componentes de la interfaz. Para esto y otras pruebas de accesibilidad se utilizó la extensión [axe-coconut](https://chrome.google.com/webstore/detail/axe-coconut-web-accessibi/iobddmbdndbbbfjopjdgadphaoihpojp/related?hl=en) cuya función es analizar una página y buscar errores de accesibilidad, después se hicieron las correcciones correspondientes: como poner texto alternativo a los thumbnails e íconos de navegación.
 
 ## Principios SOLID:
 Aunque la metodología SOLID surgió de la programación orientada a objetos, muchas de las buenas prácticas se pueden traducir al entorno de Angular-TypeScript. Particularmente en esta aplicación se hizo, en términos generales, lo siguiente:
@@ -99,3 +99,6 @@ Fue un trabajo grande en comparación con el enunciado. Sin embargo se logró mu
 * Firebase: https://firebase.google.com/
 * Angular: https://angular.io/
 * Principios SOLID: https://en.wikipedia.org/wiki/SOLID
+* Video sobre accesibilidad en web: https://www.youtube.com/watch?v=-ao_Kc_8rpE&t=216s
+* Extensión de Chrome para pruebas de accesibilidad: https://chrome.google.com/webstore/detail/axe-coconut-web-accessibi/iobddmbdndbbbfjopjdgadphaoihpojp/related?hl=en
+* Lector de pantalla para chrome: https://chrome.google.com/webstore/detail/chromevox-classic-extensi/kgejglhpjiefppelpmljglcjbhoiplfn/related?hl=en

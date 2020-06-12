@@ -71,7 +71,7 @@ Del mismo modo se implementó un controlador similar para los usuarios, más esp
 ![](https://i.ibb.co/DYhgTKH/Anotaci-n-2020-06-09-223204.png)
 
 ### Una breve aparición de Observable
-Como plus añadido nótese como se tiene la propiedad user$, el '$' en TypeScript se usa como sufijo para denotar que esa propiedad es un **observable**, cuyo uso en realidad es común en el desarrollo web. Es genial para hacer cambios dinámicos en la aplicación dependiendo de la información del usuario. 
+Como plus añadido nótese como se tiene en el diagrama anterior la propiedad user$, el '$' en TypeScript se usa como sufijo para denotar que esa propiedad es un **observable**, cuyo uso en realidad es común en el desarrollo web. Es genial para hacer cambios dinámicos en la aplicación dependiendo de la información del usuario. 
 
 ### Modelo de usuario
 Solo faltaría la interfaz de modelo para los usuarios y ya tendríamos una implementación aproximada a la arquitectura Model View Controller. Con los Views siendo por supuesto los componentes de la UI.
